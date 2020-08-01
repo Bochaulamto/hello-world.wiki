@@ -1,2 +1,2 @@
 Welcome to the hello-world wiki!
-<h1>hello you</h1>
+<h1>We fiends</h1>
